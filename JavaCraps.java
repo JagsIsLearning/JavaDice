@@ -5,6 +5,8 @@ public class JavaCraps {
         
         // TODO 1: Object Creation 
         // Instantiate a new Scanner object named 'input' to read from System.in
+        Scanner input = new Scanner(System.in);
+        
         
         
         boolean keepPlaying = true;
@@ -13,6 +15,8 @@ public class JavaCraps {
         // Main game loop
         while (keepPlaying) {
             System.out.println("\n--- NEW ROUND ---");
+            // 
+
             System.out.println("Press Enter to roll the Come Out roll...");
             input.nextLine();
             
@@ -20,17 +24,21 @@ public class JavaCraps {
             // Use Math.random() to simulate rolling two 6-sided dice.
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
+
+            int die1 = (int) (Math.random() * 6);
+            int die2 = (int) (Math.random() * 6);
             
             
-            int comeOutRoll = 7;
+            
+            int comeOutRoll = die1 + die2;
             System.out.println("You rolled a " + comeOutRoll);
             
             // TODO 3: If / Else If Statements
             // Write the logic to check for a Pass (7 or 11) or a Crap (2, 3, or 12)
-            if (???) {
+            if (comeOutRoll == 7 || comeOutRoll == 11) {
                 System.out.println("Pass! You win the come out roll!");
             } 
-            else if (???) {
+            else if (comeOutRoll == 2 || comeOutRoll == 3 || comeOutRoll == 12) {
                 System.out.println("Craps! You lose.");
             } 
             else {
