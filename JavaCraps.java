@@ -25,8 +25,8 @@ public class JavaCraps {
             // Remember Math.random() returns a double from 0.0 to 0.999... 
             // You must cast it to an (int) and shift the range to 1-6.
 
-            int die1 = (int) (Math.random() * 6);
-            int die2 = (int) (Math.random() * 6);
+            int die1 = (int) (Math.random() * 6) + 1;
+            int die2 = (int) (Math.random() * 6) +1;
             
             
             
