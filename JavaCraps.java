@@ -26,7 +26,7 @@ public class JavaCraps {
             // You must cast it to an (int) and shift the range to 1-6.
 
             int die1 = (int) (Math.random() * 6) + 1;
-            int die2 = (int) (Math.random() * 6) +1;
+            int die2 = (int) (Math.random() * 6) + 1;
             
             
             
