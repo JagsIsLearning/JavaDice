@@ -60,7 +60,7 @@ public class JavaCraps {
                     die1 = (int)(Math.random() * 6) + 1;
                     die2 = (int)(Math.random() * 6) + 1;
                     currentRoll = die1 + die2;
-                    
+                    dcondition = !(currentRoll == point || currentRoll == 7);
                     System.out.println("You rolled a " + currentRoll);
                 }
                 
